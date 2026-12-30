@@ -54,10 +54,10 @@ DSH 自带的侧栏把每个插件都列成一行。我装到十几个插件之�
 
 ## 安装
 
-DSH 插件通过 profile 管理。用 DSH 自带的命令从 GitHub 安装到对应 profile（例如桌面版 `desktop`）：
+DSH 插件通过 profile 管理。用 DSH 自带的命令从 GitHub Release 安装 1.0.0 到对应 profile（例如桌面版 `desktop`）：
 
 ```bash
-dsh plugin --profile desktop add github:luxiangyi1203/dsh-plugin-sidebar-shelf
+dsh plugin --profile desktop add https://github.com/luxiangyi1203/dsh-plugin-sidebar-shelf/releases/download/v1.0.0/dsh-plugin-sidebar-shelf-1.0.0.tgz
 ```
 
 装完**重启 DeepSeek Harness** 生效。上架插件市场后，也可以在市场里直接搜索「侧栏收纳格 / Sidebar Shelf」安装。
@@ -81,7 +81,7 @@ dsh plugin --profile desktop add ./dsh-plugin-sidebar-shelf
 ## 兼容性
 
 - 当前在 DSH `0.4.0-rc.2`、Node `24.22.3` 的桌面版上日常使用。
-- 仓库自带 37 条浏览器回归用例（`tests/regression.cjs`，无头 Edge/Chromium），覆盖布局、分组、拖拽、右键菜单、导入导出、窄屏滚动和清理逻辑。
+- 仓库自带 39 条浏览器回归用例（`tests/regression.cjs`，无头 Edge/Chromium），覆盖布局、分组、拖拽、右键菜单、导入导出、窄屏滚动和清理逻辑。
 - 只在桌面端验证过；其他平台或 DSH 版本遇到问题欢迎提 issue。
 
 ## 权限与隐私
